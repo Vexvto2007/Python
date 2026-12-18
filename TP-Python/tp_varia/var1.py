@@ -1,0 +1,10 @@
+nom_station = str("Toit bâtiment B")
+temperature = float(21.5)
+humidite = int(65)
+en_ligne = bool(True)
+
+print(nom_station, type(nom_station))
+print(temperature, type(temperature))
+print(humidite, type(humidite))
+print(en_ligne, type(en_ligne))
+print(f"{nom_station} : {temperature}°C, {humidite} % d'humidité.")
